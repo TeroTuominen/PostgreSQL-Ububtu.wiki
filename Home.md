@@ -1,4 +1,4 @@
-ostgres@UbuntuDB:~$ sudo apt-get install postgresql-server-dev-15
+Postgres@UbuntuDB:~$ sudo apt-get install postgresql-server-dev-15
 Reading package lists... Done
 Building dependency tree... Done
 Reading state information... Done
