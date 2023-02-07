@@ -1,12 +1,11 @@
 Install
 
-...
+
 Postgres@UbuntuDB:~$ sudo apt-get install postgresql-server-dev-15
 Reading package lists... Done
 Building dependency tree... Done
 Reading state information... Done
-The following NEW packages will be installed:
-  postgresql-server-dev-15
+The following NEW packages will be installed: postgresql-server-dev-15
 0 upgraded, 1 newly installed, 0 to remove and 25 not upgraded.
 Need to get 1 134 kB of archives.
 After this operation, 6 937 kB of additional disk space will be used.
@@ -40,5 +39,5 @@ max_connections = 100			# (change requires restart)
 superuser_reserved_connections = 3	# (change requires restart)
 
 ## pg_hba.conf
-# Allow connections from local area network(intranet VMnet 2)
+Allow connections from local area network(intranet VMnet 2)
 host    all             all             192.168.192.0/24        scram-sha-256
