@@ -1,3 +1,6 @@
+Install
+
+...
 Postgres@UbuntuDB:~$ sudo apt-get install postgresql-server-dev-15
 Reading package lists... Done
 Building dependency tree... Done
@@ -23,10 +26,10 @@ ii  postgresql-client-15                       15.1-1.pgdg22.04+1               
 ii  postgresql-client-common                   246.pgdg22.04+1                         all          manager for multiple PostgreSQL client versions
 ii  postgresql-common                          246.pgdg22.04+1                         all          PostgreSQL database-cluster manager
 ii  postgresql-server-dev-15                   15.1-1.pgdg22.04+1                      amd64        development files for PostgreSQL 15 server-side programming
+...
 
-
-postgresql.conf
-# - Connection Settings -
+## postgresql.conf
+...
 
 listen_addresses = '*'		# what IP address(es) to listen on;
 					# comma-separated list of addresses;
@@ -36,6 +39,6 @@ port = 5432				# (change requires restart)
 max_connections = 100			# (change requires restart)
 superuser_reserved_connections = 3	# (change requires restart)
 
-pg_hba.conf
+## pg_hba.conf
 # Allow connections from local area network(intranet VMnet 2)
 host    all             all             192.168.192.0/24        scram-sha-256
