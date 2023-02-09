@@ -6,16 +6,18 @@ Seuraavasta koodikatkelmassa on keskeiset oletusasetukset
 
 ## Tietokannan pääkäyttäjä
 
-Tietokannan pääkäyttäjälle luotiin tili 'postgres'.
-Lisää pääkäyttäjiä voi luoda **psql**-komennolla. Komennon suoritus edellyttää impersonointia 'postgres'-käyttäjäksi: "sudo -i -u postgres'. Tämän jälkeen käynnistetään komentopohjainen sql-tulkki komennolla "pswl" Uusi käyttäjätunnus on luotava versio 15 tukemalla tavalla: CREATE ROLE **** PASSWORD '******' SUPERUSE INHERIT LOGIN;' Käyttäjäluonnin onnistumisen voi tarkistaa komennolla '\du'.
+Asennuksessa tietokannan pääkäyttäjälle luotiin oletuksena tili 'postgres'.
+Lisää pääkäyttäjiä voi luoda postgresqlkonsolissa. Kirjaudu postgres:iin komennolla 'sudo -i -u postgres', konsoli avataan **psql**-komennolla. Uusi käyttäjätunnus on luotava versio 15 tukemalla tavalla: 'CREATE ROLE **** PASSWORD '******' SUPERUSE INHERIT LOGIN;' Käyttäjäluonnin onnistumisen voi tarkistaa komennolla '\du'.
 
 ## Palomuuriasetukset
 Graafinen palomuurin hallintaohjelma ei välttämättä tee  liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalissa komennolla: 'SUDO ufw allow from 192.168.192.0/24 to any port 5432 proto tcp". Terminaalissa tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
 
-Järjestelmähallinta
+## Järjestelmähallinta
 
 Palveluiden ja käyttäjien hallintaa varten koneeseen on asennettu **Webmin**-hallintasovellus. Asennus on tehty seuraavan ohjeen mukaisesti:
 https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04 Sovellus kuuntelee TCP-porttia '10000'.
+
+
 
 ## postgresql.conf
 
