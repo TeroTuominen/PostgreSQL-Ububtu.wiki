@@ -12,6 +12,11 @@ Lisää pääkäyttäjiä voi luoda **psql**-komennolla. Komennon suoritus edell
 ## Palomuuriasetukset
 Graafinen palomuurin hallintaohjelma ei välttämättä tee  liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalissa komennolla: 'SUDO ufw allow from 192.168.192.0/24 to any port 5432 proto tcp". Terminaalissa tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
 
+Järjestelmähallinta
+
+Palveluiden ja käyttäjien hallintaa varten koneeseen on asennettu **Webmin**-hallintasovellus. Asennus on tehty seuraavan ohjeen mukaisesti:
+https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-20-04
+
 ## postgresql.conf
 
 Asennuksen jälkeen aktivoidaan kaikki verkkokortit ottamaan vastaan yhteyksiä. Se tehdään muokkaamalla 'postgresql.conf'-tiedostoa sopivalla editorilla esim. **nano**. Muokkaus on tehtävä pääkäyttäjänä. Asetustiedosto löytyvät hakemistosta '/etc/postgresql/15/main'.
