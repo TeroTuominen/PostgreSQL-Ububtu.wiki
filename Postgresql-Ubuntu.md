@@ -1,6 +1,6 @@
 # Asennushakemistot ja perusasetukset
 
-Palvelimena käytetään versioita 14 **apt** repositoriosta ```apt-get install postgresql-15```
+Palvelimena käytetään versioita 15 **apt** repositoriosta ```apt-get install postgresql-15```
 
 Seuraavasta koodikatkelmassa on keskeiset oletusasetukset
 
