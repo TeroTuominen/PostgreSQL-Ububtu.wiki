@@ -11,8 +11,7 @@ Lisää pääkäyttäjiä voi luoda **psql**-komennolla. Komennon suoritus edell
 Graafinen palomuurin hallintaohjelma ei välttämättä tee  liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalissa komennolla: 'SUDO ufw allow from 192.168.192.0/24 port 5432 proto tcp". Terminaalissa tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
 
 ## postgresql.conf
-...
-
+```
 listen_addresses = '*'		# what IP address(es) to listen on;
 					# comma-separated list of addresses;
 					# defaults to 'localhost'; use '*' for all
@@ -24,3 +23,4 @@ superuser_reserved_connections = 3	# (change requires restart)
 ## pg_hba.conf
 Allow connections from local area network(intranet VMnet 2)
 host    all             all             192.168.192.0/24        scram-sha-256
+```
