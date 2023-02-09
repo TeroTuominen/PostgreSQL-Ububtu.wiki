@@ -1,3 +1,7 @@
+# Asennushakemistot ja perusasetukset
+
+Seuraavasta koodikatkelmassa on keskeiset oletusasetukset
+
 ## Tietokannan pääkäyttäjä
 
 Tietokannan pääkäyttäjälle luotiin tili 'postgres'.
