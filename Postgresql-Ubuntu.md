@@ -7,7 +7,7 @@ Seuraavasta koodikatkelmassa on keskeiset oletusasetukset
 ## Tietokannan pääkäyttäjä
 
 Asennuksessa tietokannan pääkäyttäjälle luotiin oletuksena tili 'postgres'.
-Lisää pääkäyttäjiä voi luoda postgresqlkonsolissa. Kirjaudu postgres:iin komennolla 'sudo -i -u postgres', konsoli avataan **psql**-komennolla. Uusi käyttäjätunnus on luotava versio 15 tukemalla tavalla: 'CREATE ROLE **** PASSWORD '******' SUPERUSE INHERIT LOGIN;' Käyttäjäluonnin onnistumisen voi tarkistaa komennolla '\du'.
+Lisää pääkäyttäjiä voi luoda postgresqlkonsolissa. Kirjaudu postgres:iin komennolla 'sudo -i -u postgres', konsoli avataan **psql**-komennolla. Uusi käyttäjätunnus on luotava versio 15 tukemalla tavalla: 'CREATE ROLE name PASSWORD '******' SUPERUSER INHERIT LOGIN;' Käyttäjäluonnin onnistumisen voi tarkistaa komennolla '\du'.
 
 ## Palomuuriasetukset
 Graafinen palomuurin hallintaohjelma ei välttämättä tee  liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalissa komennolla: 'SUDO ufw allow from 192.168.192.0/24 to any port 5432 proto tcp". Terminaalissa tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
